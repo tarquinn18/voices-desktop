@@ -1,0 +1,9 @@
+{
+  "name": "voices-desktop",
+  "productName": "Voices",
+  "version": "0.1.0",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": { "start": "electron .", "smoke": "electron . --smoke-test" },
+  "devDependencies": { "electron": "45.7.0" }
+}
